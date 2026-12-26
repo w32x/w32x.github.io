@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>w32x</title>
+  <subtitle>Apps nativos para Windows 11 em Rust e egui</subtitle>
+  <link href="https://w32x.github.io/" rel="alternate" type="text/html"/>
+  <link href="https://w32x.github.io/feed.xml" rel="self" type="application/atom+xml"/>
+  <id>https://w32x.github.io/</id>
+  <updated>2026-12-26T04:30:00+00:00</updated>
+  <author>
+    <name>w32x</name>
+    <uri>https://github.com/w32x</uri>
+  </author>
+  <entry>
+    <title>ThermalStrike: Controle de temperatura e potência para APUs AMD Ryzen mobile (Rembrandt) no Win</title>
+    <link href="https://w32x.github.io/thermalstrike.html" rel="alternate" type="text/html"/>
+    <id>https://w32x.github.io/thermalstrike.html</id>
+    <updated>2026-12-26T04:30:00+00:00</updated>
+    <summary>Controle de temperatura e potência para APUs AMD Ryzen mobile (Rembrandt) no Windows 11: SMU via PawnIO, perfis Extreme (55/70/65 W, 95 °C) e Máximo (70/85/70 W, 100 °C), gráfico ao vivo e ícone na bandeja.</summary>
+  </entry>
+  <entry>
+    <title>ByteClean: Ferramenta nativa de limpeza, debloat e ajustes do Windows 11: temporários, dupl</title>
+    <link href="https://w32x.github.io/byteclean.html" rel="alternate" type="text/html"/>
+    <id>https://w32x.github.io/byteclean.html</id>
+    <updated>2026-12-26T04:30:00+00:00</updated>
+    <summary>Ferramenta nativa de limpeza, debloat e ajustes do Windows 11: temporários, duplicados por SHA-256, arquivos grandes, pastas vazias, triturador em 3 passes, Modo Jogo com reversão, motor YARA, catálogo de telemetria, tweaks e bloatware da Store, tudo com backup.</summary>
+  </entry>
+  <entry>
+    <title>OptiScaler Client: Gerenciador nativo do OptiScaler para Windows 11: acha jogos em Steam, Epic, GOG</title>
+    <link href="https://w32x.github.io/optiscaler.html" rel="alternate" type="text/html"/>
+    <id>https://w32x.github.io/optiscaler.html</id>
+    <updated>2026-12-26T04:30:00+00:00</updated>
+    <summary>Gerenciador nativo do OptiScaler para Windows 11: acha jogos em Steam, Epic, GOG, EA, Ubisoft, Battle.net, Heroic, Xbox e Lutris, baixa os releases oficiais do GitHub e instala, atualiza ou remove o OptiScaler e os componentes com backup das DLLs originais.</summary>
+  </entry>
+  <entry>
+    <title>WinBoot: Unidade de boot WinPE ou de recuperação em RAMDISK, dual-boot e atualização do W</title>
+    <link href="https://w32x.github.io/winboot.html" rel="alternate" type="text/html"/>
+    <id>https://w32x.github.io/winboot.html</id>
+    <updated>2026-12-26T04:30:00+00:00</updated>
+    <summary>Unidade de boot WinPE ou de recuperação em RAMDISK, dual-boot e atualização do Windows 11 a partir de uma ISO, chamando diskpart, DISM, 7-Zip e bcdedit direto do executável. Manifesto requireAdministrator.</summary>
+  </entry>
+</feed>

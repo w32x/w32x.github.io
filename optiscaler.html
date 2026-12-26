@@ -12,10 +12,19 @@
 <meta property="og:title" content="OptiScaler Client: Instala, atualiza e remove o OptiScaler e os componentes nos seus jogos (w32x)">
 <meta property="og:description" content="Acha os jogos instalados em Steam, Epic, GOG, EA, Ubisoft, Battle.net, Heroic, Xbox e Lutris, baixa os releases oficiais do GitHub e gerencia o OptiScaler com os componentes Fakenvapi, DLSSG to FSR3, FSR 4, OptiPatcher e DLSS Enabler. Antes de trocar qualquer arquivo, guarda backup das DLLs originais.">
 <meta property="og:url" content="https://w32x.github.io/optiscaler.html">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://w32x.github.io/assets/og-optiscaler.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="OptiScaler Client: instala e gerencia o OptiScaler nos seus jogos">
+<meta name="twitter:image" content="https://w32x.github.io/assets/og-optiscaler.png">
+<meta name="twitter:image:alt" content="OptiScaler Client: instala e gerencia o OptiScaler nos seus jogos">
+<link rel="alternate" type="application/atom+xml" title="w32x" href="https://w32x.github.io/feed.xml">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "OptiScaler Client", "operatingSystem": "Windows 11", "applicationCategory": "UtilitiesApplication", "softwareVersion": "1.0.0", "license": "GPL-3.0-or-later", "url": "https://w32x.github.io/optiscaler.html", "downloadUrl": "https://github.com/w32x/OptiScaler/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}, "author": {"@type": "Person", "name": "w32x", "url": "https://github.com/w32x"}, "image": "https://w32x.github.io/assets/optiscaler-256.png", "description": "Acha os jogos instalados em Steam, Epic, GOG, EA, Ubisoft, Battle.net, Heroic, Xbox e Lutris, baixa os releases oficiais do GitHub e gerencia o OptiScaler com os componentes Fakenvapi, DLSSG to FSR3, FSR 4, OptiPatcher e DLSS Enabler. Antes de trocar qualquer arquivo, guarda backup das DLLs originais."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "O que o OptiScaler Client faz?", "acceptedAnswer": {"@type": "Answer", "text": "Encontra os jogos instalados, consulta os releases oficiais do OptiScaler e dos componentes no GitHub, baixa, extrai pacotes ZIP e 7z e instala as DLLs na pasta do jogo com backup das originais. Também atualiza e remove."}}, {"@type": "Question", "name": "Quais lojas e launchers são detectados?", "acceptedAnswer": {"@type": "Answer", "text": "Steam, Epic, GOG, EA, Ubisoft, Battle.net, Heroic, Xbox e Lutris, além de pastas personalizadas e de jogos adicionados manualmente pelo executável."}}, {"@type": "Question", "name": "Onde ficam os backups e os dados?", "acceptedAnswer": {"@type": "Answer", "text": "Tudo fica em %LOCALAPPDATA%\\OptiScaler: games.json, config.json, profiles, covers, cache e backups. Cada instalação copia os arquivos substituídos do jogo para backups (pasta do jogo e carimbo de data) antes de qualquer cópia, e Remover OptiScaler restaura os originais."}}, {"@type": "Question", "name": "Quais componentes o app gerencia?", "acceptedAnswer": {"@type": "Answer", "text": "Fakenvapi, DLSSG to FSR3, FSR 4, OptiPatcher e DLSS Enabler, cada um baixado do repositório oficial no GitHub, com versão disponível e estado Aplicado mostrados na tela do jogo."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "w32x", "item": "https://w32x.github.io/"}, {"@type": "ListItem", "position": 2, "name": "OptiScaler Client", "item": "https://w32x.github.io/optiscaler.html"}]}</script>
 </head>
 <body>
 <div class="wrap">
@@ -64,6 +73,17 @@
 cd OptiScaler
 cargo build --release</code></pre>
 <p>Detalhes de uso, caminhos e testes ficam no <a href="https://github.com/w32x/OptiScaler#readme">README do repositório</a>.</p>
+<h2>Perguntas frequentes</h2>
+<dl class="faq">
+  <dt>O que o OptiScaler Client faz?</dt>
+  <dd>Encontra os jogos instalados, consulta os releases oficiais do OptiScaler e dos componentes no GitHub, baixa, extrai pacotes ZIP e 7z e instala as DLLs na pasta do jogo com backup das originais. Também atualiza e remove.</dd>
+  <dt>Quais lojas e launchers são detectados?</dt>
+  <dd>Steam, Epic, GOG, EA, Ubisoft, Battle.net, Heroic, Xbox e Lutris, além de pastas personalizadas e de jogos adicionados manualmente pelo executável.</dd>
+  <dt>Onde ficam os backups e os dados?</dt>
+  <dd>Tudo fica em %LOCALAPPDATA%\OptiScaler: games.json, config.json, profiles, covers, cache e backups. Cada instalação copia os arquivos substituídos do jogo para backups (pasta do jogo e carimbo de data) antes de qualquer cópia, e Remover OptiScaler restaura os originais.</dd>
+  <dt>Quais componentes o app gerencia?</dt>
+  <dd>Fakenvapi, DLSSG to FSR3, FSR 4, OptiPatcher e DLSS Enabler, cada um baixado do repositório oficial no GitHub, com versão disponível e estado Aplicado mostrados na tela do jogo.</dd>
+</dl>
 <div class="en">
   <h2>English</h2>
   <p>OptiScaler Client is a native Windows 11 manager for OptiScaler in Rust and egui: it finds installed games (Steam, Epic, GOG, EA, Ubisoft, Battle.net, Heroic, Xbox, Lutris), downloads official releases and components, installs, updates or removes them and keeps backups of the original DLLs.</p>

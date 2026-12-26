@@ -12,10 +12,19 @@
 <meta property="og:title" content="ThermalStrike: Controle de temperatura e potência para APUs Ryzen mobile no Windows 11 (w32x)">
 <meta property="og:description" content="Lê temperatura, potência e clock direto do SMU pelo PawnIO e mantém os perfis STAPM/FAST/SLOW aplicados a cada 3 segundos, porque o firmware volta aos padrões quando o PC fica ocioso. Perfis Extreme (55/70/65 W, teto de 95 °C) e Máximo (70/85/70 W, teto de 100 °C), gráfico ao vivo e ícone na bandeja.">
 <meta property="og:url" content="https://w32x.github.io/thermalstrike.html">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://w32x.github.io/assets/og-thermalstrike.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ThermalStrike: controle de temperatura e potência para APUs Ryzen mobile">
+<meta name="twitter:image" content="https://w32x.github.io/assets/og-thermalstrike.png">
+<meta name="twitter:image:alt" content="ThermalStrike: controle de temperatura e potência para APUs Ryzen mobile">
+<link rel="alternate" type="application/atom+xml" title="w32x" href="https://w32x.github.io/feed.xml">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ThermalStrike", "operatingSystem": "Windows 11", "applicationCategory": "UtilitiesApplication", "softwareVersion": "1.0.0", "license": "GPL-3.0-or-later", "url": "https://w32x.github.io/thermalstrike.html", "downloadUrl": "https://github.com/w32x/ThermalStrike/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}, "author": {"@type": "Person", "name": "w32x", "url": "https://github.com/w32x"}, "image": "https://w32x.github.io/assets/thermalstrike-256.png", "description": "Lê temperatura, potência e clock direto do SMU pelo PawnIO e mantém os perfis STAPM/FAST/SLOW aplicados a cada 3 segundos, porque o firmware volta aos padrões quando o PC fica ocioso. Perfis Extreme (55/70/65 W, teto de 95 °C) e Máximo (70/85/70 W, teto de 100 °C), gráfico ao vivo e ícone na bandeja."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Para quais processadores o ThermalStrike funciona?", "acceptedAnswer": {"@type": "Answer", "text": "APUs AMD Ryzen mobile da família Rembrandt no Windows 11 x64. O app lê temperatura (tctl), potência e clock direto do SMU da APU pelo PawnIO."}}, {"@type": "Question", "name": "O ThermalStrike precisa de administrador?", "acceptedAnswer": {"@type": "Answer", "text": "O manifesto do executável é asInvoker: o UAC só aparece quando o app instala ou reinstala o driver PawnIO, que exige privilégio de administrador."}}, {"@type": "Question", "name": "Por que o perfil é reaplicado a cada 3 segundos?", "acceptedAnswer": {"@type": "Answer", "text": "Porque o firmware da APU volta aos limites de fábrica quando o PC fica ocioso. O app reenvia STAPM, FAST e SLOW a cada 3 segundos para manter o perfil escolhido, incluindo os tetos de 95 °C (Extreme) e 100 °C (Máximo)."}}, {"@type": "Question", "name": "Quais perfis vêm prontos?", "acceptedAnswer": {"@type": "Answer", "text": "Extreme (55/70/65 W, teto de 95 °C) e Máximo (70/85/70 W, teto de 100 °C), além da opção de reaplicar o perfil ao iniciar e de escolher o último perfil usado."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "w32x", "item": "https://w32x.github.io/"}, {"@type": "ListItem", "position": 2, "name": "ThermalStrike", "item": "https://w32x.github.io/thermalstrike.html"}]}</script>
 </head>
 <body>
 <div class="wrap">
@@ -65,6 +74,17 @@
 cd ThermalStrike
 cargo build --release</code></pre>
 <p>Detalhes de uso, caminhos e testes ficam no <a href="https://github.com/w32x/ThermalStrike#readme">README do repositório</a>.</p>
+<h2>Perguntas frequentes</h2>
+<dl class="faq">
+  <dt>Para quais processadores o ThermalStrike funciona?</dt>
+  <dd>APUs AMD Ryzen mobile da família Rembrandt no Windows 11 x64. O app lê temperatura (tctl), potência e clock direto do SMU da APU pelo PawnIO.</dd>
+  <dt>O ThermalStrike precisa de administrador?</dt>
+  <dd>O manifesto do executável é asInvoker: o UAC só aparece quando o app instala ou reinstala o driver PawnIO, que exige privilégio de administrador.</dd>
+  <dt>Por que o perfil é reaplicado a cada 3 segundos?</dt>
+  <dd>Porque o firmware da APU volta aos limites de fábrica quando o PC fica ocioso. O app reenvia STAPM, FAST e SLOW a cada 3 segundos para manter o perfil escolhido, incluindo os tetos de 95 °C (Extreme) e 100 °C (Máximo).</dd>
+  <dt>Quais perfis vêm prontos?</dt>
+  <dd>Extreme (55/70/65 W, teto de 95 °C) e Máximo (70/85/70 W, teto de 100 °C), além da opção de reaplicar o perfil ao iniciar e de escolher o último perfil usado.</dd>
+</dl>
 <div class="en">
   <h2>English</h2>
   <p>ThermalStrike is a native Windows 11 app in Rust and egui for AMD Ryzen mobile APUs (Rembrandt). It reads temperature, power and clocks from the SMU through PawnIO and reapplies the STAPM/FAST/SLOW profile every 3 seconds. Extreme (55/70/65 W) and Maximum (70/85/70 W) profiles.</p>

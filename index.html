@@ -12,7 +12,14 @@
 <meta property="og:title" content="w32x: ferramentas nativas para Windows 11 em Rust e egui">
 <meta property="og:description" content="ThermalStrike, ByteClean, OptiScaler Client e WinBoot: aplicativos nativos para Windows 11 escritos em Rust e egui, sem Electron e sem runtime web. Código aberto no GitHub.">
 <meta property="og:url" content="https://w32x.github.io/">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://w32x.github.io/assets/og-w32x.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="w32x: ferramentas nativas para Windows 11 em Rust e egui">
+<meta name="twitter:image" content="https://w32x.github.io/assets/og-w32x.png">
+<meta name="twitter:image:alt" content="w32x: ferramentas nativas para Windows 11 em Rust e egui">
+<link rel="alternate" type="application/atom+xml" title="w32x" href="https://w32x.github.io/feed.xml">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">{
@@ -27,6 +34,7 @@
     {"@type": "ListItem", "position": 4, "url": "https://w32x.github.io/winboot.html", "name": "WinBoot"}
   ]
 }</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "O que é o w32x?", "acceptedAnswer": {"@type": "Answer", "text": "O w32x publica aplicativos nativos para Windows 11 escritos em Rust e egui: ThermalStrike, ByteClean, OptiScaler Client e WinBoot. Cada app é um único .exe, sem Electron e sem runtime web."}}, {"@type": "Question", "name": "Os aplicativos são gratuitos e de código aberto?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Todos os projetos têm código aberto no GitHub em github.com/w32x, com releases públicas para download e licenças MIT ou GPL-3.0."}}, {"@type": "Question", "name": "Os aplicativos enviam telemetria?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Nenhum dos apps tem backend, conta ou telemetria: o executável chama direto as APIs do Windows."}}]}</script>
 </head>
 <body>
 <div class="wrap">
@@ -74,6 +82,15 @@
 </ul>
 <h2>Links</h2>
 <p>Perfil no GitHub: <a href="https://github.com/w32x">github.com/w32x</a>. Cada projeto tem releases, código-fonte e issues abertas.</p>
+<h2>Perguntas frequentes</h2>
+<dl class="faq">
+  <dt>O que é o w32x?</dt>
+  <dd>O w32x publica aplicativos nativos para Windows 11 escritos em Rust e egui: ThermalStrike, ByteClean, OptiScaler Client e WinBoot. Cada app é um único .exe, sem Electron e sem runtime web.</dd>
+  <dt>Os aplicativos são gratuitos e de código aberto?</dt>
+  <dd>Sim. Todos os projetos têm código aberto no GitHub em github.com/w32x, com releases públicas para download e licenças MIT ou GPL-3.0.</dd>
+  <dt>Os aplicativos enviam telemetria?</dt>
+  <dd>Não. Nenhum dos apps tem backend, conta ou telemetria: o executável chama direto as APIs do Windows.</dd>
+</dl>
 <div class="en">
   <h2>English</h2>
   <p>w32x builds native Windows 11 tools in Rust and egui: ThermalStrike (Ryzen mobile thermal and power limits), ByteClean (cleanup, debloat and tweaks), OptiScaler Client (installs and manages OptiScaler and its components) and WinBoot (WinPE boot drive, dual-boot and Windows 11 upgrades). No Electron, no telemetry, open source on GitHub.</p>
