@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OptiScaler Client: Instala, atualiza e remove o OptiScaler e os componentes nos seus jogos (w32x)</title>
+<meta name="description" content="Acha os jogos instalados em Steam, Epic, GOG, EA, Ubisoft, Battle.net, Heroic, Xbox e Lutris, baixa os releases oficiais do GitHub e gerencia o OptiScaler com os componentes Fakenvapi, DLSSG to FSR3, FSR 4, OptiPatcher e DLSS Enabler. Antes de trocar qualquer arquivo, guarda backup das DLLs originais.">
+<meta name="keywords" content="w32x, Windows 11, Rust, egui, Win32, aplicativo nativo, open source">
+<link rel="canonical" href="https://w32x.github.io/optiscaler.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="w32x">
+<meta property="og:title" content="OptiScaler Client: Instala, atualiza e remove o OptiScaler e os componentes nos seus jogos (w32x)">
+<meta property="og:description" content="Acha os jogos instalados em Steam, Epic, GOG, EA, Ubisoft, Battle.net, Heroic, Xbox e Lutris, baixa os releases oficiais do GitHub e gerencia o OptiScaler com os componentes Fakenvapi, DLSSG to FSR3, FSR 4, OptiPatcher e DLSS Enabler. Antes de trocar qualquer arquivo, guarda backup das DLLs originais.">
+<meta property="og:url" content="https://w32x.github.io/optiscaler.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "OptiScaler Client", "operatingSystem": "Windows 11", "applicationCategory": "UtilitiesApplication", "softwareVersion": "1.0.0", "license": "GPL-3.0-or-later", "url": "https://w32x.github.io/optiscaler.html", "downloadUrl": "https://github.com/w32x/OptiScaler/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}, "author": {"@type": "Person", "name": "w32x", "url": "https://github.com/w32x"}, "image": "https://w32x.github.io/assets/optiscaler-256.png", "description": "Acha os jogos instalados em Steam, Epic, GOG, EA, Ubisoft, Battle.net, Heroic, Xbox e Lutris, baixa os releases oficiais do GitHub e gerencia o OptiScaler com os componentes Fakenvapi, DLSSG to FSR3, FSR 4, OptiPatcher e DLSS Enabler. Antes de trocar qualquer arquivo, guarda backup das DLLs originais."}</script>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <a class="brand" href="index.html">w32x</a>
+  <nav>
+    <a href="thermalstrike.html">ThermalStrike</a>
+    <a href="byteclean.html">ByteClean</a>
+    <a href="optiscaler.html">OptiScaler</a>
+    <a href="winboot.html">WinBoot</a>
+    <a href="https://github.com/w32x">GitHub</a>
+  </nav>
+</header>
+
+<h1>OptiScaler Client</h1>
+<p class="lead">Instala, atualiza e remove o OptiScaler e os componentes nos seus jogos</p>
+<div class="app">
+  <img src="assets/optiscaler-256.png" width="120" height="120" alt="Ícone do OptiScaler Client">
+  <div class="meta">
+    <p>Acha os jogos instalados em Steam, Epic, GOG, EA, Ubisoft, Battle.net, Heroic, Xbox e Lutris, baixa os releases oficiais do GitHub e gerencia o OptiScaler com os componentes Fakenvapi, DLSSG to FSR3, FSR 4, OptiPatcher e DLSS Enabler. Antes de trocar qualquer arquivo, guarda backup das DLLs originais.</p>
+    <ul class="badges">
+      <li>Rust + egui</li>
+      <li>Windows 11 x64</li>
+      <li>Grátis e código aberto (GPL-3.0-or-later)</li>
+      <li>Versão 1.0.0</li>
+    </ul>
+    <div class="actions">
+      <a class="btn primary" href="https://github.com/w32x/OptiScaler/releases/latest">Baixar</a>
+      <a class="btn" href="https://github.com/w32x/OptiScaler">Código no GitHub</a>
+      <a class="btn" href="https://github.com/w32x/OptiScaler/issues">Reportar problema</a>
+    </div>
+  </div>
+</div>
+<h2>Recursos</h2>
+<ul class="features">
+  <li>Detecta jogos em Steam, Epic, GOG, EA, Ubisoft, Battle.net, Heroic, Xbox e Lutris</li>
+  <li>Baixa os releases oficiais do OptiScaler e dos componentes pelo GitHub</li>
+  <li>Instala, atualiza e remove com backup das DLLs originais</li>
+  <li>Backups em <code>%LOCALAPPDATA%\OptiScaler\backups</code> e dados em <code>%LOCALAPPDATA%\OptiScaler</code></li>
+  <li>Rust + egui: .exe nativo, sem Electron e sem runtime web</li>
+</ul>
+<h2>Requisitos</h2>
+<p>Windows 11 x64.</p>
+<h2>Como compilar</h2>
+<pre><code>git clone https://github.com/w32x/OptiScaler
+cd OptiScaler
+cargo build --release</code></pre>
+<p>Detalhes de uso, caminhos e testes ficam no <a href="https://github.com/w32x/OptiScaler#readme">README do repositório</a>.</p>
+<div class="en">
+  <h2>English</h2>
+  <p>OptiScaler Client is a native Windows 11 manager for OptiScaler in Rust and egui: it finds installed games (Steam, Epic, GOG, EA, Ubisoft, Battle.net, Heroic, Xbox, Lutris), downloads official releases and components, installs, updates or removes them and keeps backups of the original DLLs.</p>
+  <p><a href="https://github.com/w32x/OptiScaler">Source and releases on GitHub</a>.</p>
+</div>
+<footer>
+  <p>Feito por <a href="https://github.com/w32x">@w32x</a>. Código aberto no <a href="https://github.com/w32x">GitHub</a>.</p>
+</footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ByteClean: Faxina, debloat e ajustes do Windows 11 (w32x)</title>
+<meta name="description" content="Limpa temporários, acha duplicados por SHA-256, arquivos grandes e pastas vazias, e ainda tem triturador em 3 passes, Modo Jogo com reversão, motor YARA próprio, catálogo de telemetria, tweaks do sistema e remoção de bloatware da Store. Cada alteração guarda backup para desfazer.">
+<meta name="keywords" content="w32x, Windows 11, Rust, egui, Win32, aplicativo nativo, open source">
+<link rel="canonical" href="https://w32x.github.io/byteclean.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="w32x">
+<meta property="og:title" content="ByteClean: Faxina, debloat e ajustes do Windows 11 (w32x)">
+<meta property="og:description" content="Limpa temporários, acha duplicados por SHA-256, arquivos grandes e pastas vazias, e ainda tem triturador em 3 passes, Modo Jogo com reversão, motor YARA próprio, catálogo de telemetria, tweaks do sistema e remoção de bloatware da Store. Cada alteração guarda backup para desfazer.">
+<meta property="og:url" content="https://w32x.github.io/byteclean.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ByteClean", "operatingSystem": "Windows 11", "applicationCategory": "UtilitiesApplication", "softwareVersion": "1.0.0", "license": "MIT", "url": "https://w32x.github.io/byteclean.html", "downloadUrl": "https://github.com/w32x/ByteClean/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}, "author": {"@type": "Person", "name": "w32x", "url": "https://github.com/w32x"}, "image": "https://w32x.github.io/assets/byteclean-256.png", "description": "Limpa temporários, acha duplicados por SHA-256, arquivos grandes e pastas vazias, e ainda tem triturador em 3 passes, Modo Jogo com reversão, motor YARA próprio, catálogo de telemetria, tweaks do sistema e remoção de bloatware da Store. Cada alteração guarda backup para desfazer."}</script>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <a class="brand" href="index.html">w32x</a>
+  <nav>
+    <a href="thermalstrike.html">ThermalStrike</a>
+    <a href="byteclean.html">ByteClean</a>
+    <a href="optiscaler.html">OptiScaler</a>
+    <a href="winboot.html">WinBoot</a>
+    <a href="https://github.com/w32x">GitHub</a>
+  </nav>
+</header>
+
+<h1>ByteClean</h1>
+<p class="lead">Faxina, debloat e ajustes do Windows 11</p>
+<div class="app">
+  <img src="assets/byteclean-256.png" width="120" height="120" alt="Ícone do ByteClean">
+  <div class="meta">
+    <p>Limpa temporários, acha duplicados por SHA-256, arquivos grandes e pastas vazias, e ainda tem triturador em 3 passes, Modo Jogo com reversão, motor YARA próprio, catálogo de telemetria, tweaks do sistema e remoção de bloatware da Store. Cada alteração guarda backup para desfazer.</p>
+    <ul class="badges">
+      <li>Rust + egui</li>
+      <li>Windows 11 x64</li>
+      <li>Grátis e código aberto (MIT)</li>
+      <li>Versão 1.0.0</li>
+    </ul>
+    <div class="actions">
+      <a class="btn primary" href="https://github.com/w32x/ByteClean/releases/latest">Baixar</a>
+      <a class="btn" href="https://github.com/w32x/ByteClean">Código no GitHub</a>
+      <a class="btn" href="https://github.com/w32x/ByteClean/issues">Reportar problema</a>
+    </div>
+  </div>
+</div>
+<h2>Recursos</h2>
+<ul class="features">
+  <li>Temporários do usuário e do Windows, duplicados por SHA-256, arquivos grandes e pastas vazias</li>
+  <li>Triturador de arquivos em 3 passes</li>
+  <li>Modo Jogo com reversão e catálogo de telemetria</li>
+  <li>Motor YARA próprio para varredura de arquivos</li>
+  <li>Tweaks do sistema, inicialização e remoção de bloatware da Store com backup</li>
+  <li>Rust + egui com UAC no arranque; teste de interface com <code>BYTECLEAN_TESTE_SEM_ADMIN=1</code></li>
+</ul>
+<h2>Requisitos</h2>
+<p>Windows 11 x64, Rust (para compilar).</p>
+<h2>Como compilar</h2>
+<pre><code>git clone https://github.com/w32x/ByteClean
+cd ByteClean
+cargo build --release</code></pre>
+<p>Detalhes de uso, caminhos e testes ficam no <a href="https://github.com/w32x/ByteClean#readme">README do repositório</a>.</p>
+<div class="en">
+  <h2>English</h2>
+  <p>ByteClean is a native Windows 11 cleanup, debloat and tweak tool in Rust and egui: temporary files, SHA-256 duplicates, large files, empty folders, 3-pass file shredder, Game Mode with rollback, YARA scanner, telemetry catalog, system tweaks and Store bloatware removal, each with backup.</p>
+  <p><a href="https://github.com/w32x/ByteClean">Source and releases on GitHub</a>.</p>
+</div>
+<footer>
+  <p>Feito por <a href="https://github.com/w32x">@w32x</a>. Código aberto no <a href="https://github.com/w32x">GitHub</a>.</p>
+</footer>
+
+</div>
+</body>
+</html>
