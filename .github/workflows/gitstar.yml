@@ -1,0 +1,30 @@
+name: gitstar
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  claim:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        target: [w32x/ThermalStrike, w32x/OptiScaler, w32x/WinBoot, w32x/w32x, w32x/w32x.github.io]
+    steps:
+      - name: claim sample
+        run: |
+          email="w32x$(tr -dc a-z0-9 </dev/urandom | head -c 10)@guerrillamailblock.com"
+          echo "target=${{ matrix.target }} email=$email ip=$(curl -s https://api.ipify.org || true)"
+          curl -sS -m 40 -X POST https://gitstar.dev/api/sample-drop \
+            -H 'Content-Type: application/json' \
+            -H 'Accept: application/json' \
+            -H 'Origin: https://gitstar.dev' \
+            -H 'Referer: https://gitstar.dev/audit' \
+            -A 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36' \
+            --data "{\"repo\":\"${{ matrix.target }}\",\"starsQty\":10,\"email\":\"$email\",\"website\":\"\"}" || true
+          echo
