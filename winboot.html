@@ -3,27 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>WinBoot: Unidade de boot, dual-boot e atualização do Windows 11 (w32x)</title>
-<meta name="description" content="Cria unidade de boot WinPE com o instalador ou de recuperação em RAMDISK, instala o Windows 11 em outra partição como dual-boot e roda o setup de uma ISO para atualizar a instalação atual, chamando diskpart, DISM, 7-Zip e bcdedit direto do binário.">
+<title>WinBoot: Unidade de boot e atualização do Windows 11 (w32x)</title>
+<meta name="description" content="Cria unidade de boot WinPE com o instalador e roda o setup de uma ISO para atualizar o Windows 11, chamando diskpart, DISM, 7-Zip e bcdedit direto do binário.">
 <meta name="keywords" content="w32x, Windows 11, Rust, egui, Win32, aplicativo nativo, open source">
 <link rel="canonical" href="https://w32x.github.io/winboot.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="w32x">
-<meta property="og:title" content="WinBoot: Unidade de boot, dual-boot e atualização do Windows 11 (w32x)">
-<meta property="og:description" content="Cria unidade de boot WinPE com o instalador ou de recuperação em RAMDISK, instala o Windows 11 em outra partição como dual-boot e roda o setup de uma ISO para atualizar a instalação atual, chamando diskpart, DISM, 7-Zip e bcdedit direto do binário.">
+<meta property="og:title" content="WinBoot: Unidade de boot e atualização do Windows 11 (w32x)">
+<meta property="og:description" content="Cria unidade de boot WinPE com o instalador e roda o setup de uma ISO para atualizar o Windows 11, chamando diskpart, DISM, 7-Zip e bcdedit direto do binário.">
 <meta property="og:url" content="https://w32x.github.io/winboot.html">
 <meta property="og:image" content="https://w32x.github.io/assets/og-winboot.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="WinBoot: unidade de boot WinPE, dual-boot e atualização do Windows 11">
+<meta property="og:image:alt" content="WinBoot: unidade de boot WinPE e atualização do Windows 11">
 <meta name="twitter:image" content="https://w32x.github.io/assets/og-winboot.png">
-<meta name="twitter:image:alt" content="WinBoot: unidade de boot WinPE, dual-boot e atualização do Windows 11">
+<meta name="twitter:image:alt" content="WinBoot: unidade de boot WinPE e atualização do Windows 11">
 <link rel="alternate" type="application/atom+xml" title="w32x" href="https://w32x.github.io/feed.xml">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="stylesheet" href="style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "WinBoot", "operatingSystem": "Windows 11", "applicationCategory": "UtilitiesApplication", "softwareVersion": "1.1.3", "license": "GPL-3.0-or-later", "url": "https://w32x.github.io/winboot.html", "downloadUrl": "https://github.com/w32x/WinBoot/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}, "author": {"@type": "Person", "name": "w32x", "url": "https://github.com/w32x"}, "image": "https://w32x.github.io/assets/winboot-256.png", "description": "Cria unidade de boot WinPE com o instalador ou de recuperação em RAMDISK, instala o Windows 11 em outra partição como dual-boot e roda o setup de uma ISO para atualizar a instalação atual, chamando diskpart, DISM, 7-Zip e bcdedit direto do binário."}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "O que o WinBoot faz?", "acceptedAnswer": {"@type": "Answer", "text": "Prepara uma unidade de boot WinPE com o instalador ou de recuperação em RAMDISK, instala o Windows 11 em outra partição como dual-boot e roda o setup de uma ISO para atualizar a instalação atual, chamando diskpart, dism, 7z.exe e bcdedit direto do binário."}}, {"@type": "Question", "name": "Quais dependências o WinBoot precisa?", "acceptedAnswer": {"@type": "Answer", "text": "A pasta deps ao lado do executável (ou até seis níveis acima, ou em C:\\Program Files\\7-Zip) com 7z.exe, 7z.dll, dism.7z e hashes.txt. O ZIP da release já traz a pasta deps junto."}}, {"@type": "Question", "name": "Por que o WinBoot pede administrador na abertura?", "acceptedAnswer": {"@type": "Answer", "text": "O manifesto é requireAdministrator: diskpart, DISM e bcdedit não fazem nada sem elevação, então o UAC é pedido já na abertura do app."}}, {"@type": "Question", "name": "O WinBoot contorna os requisitos do Windows 11?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Na atualização a partir de uma ISO, o app grava um unattend.xml próprio (ou copia o informado) com os requisitos do Windows 11 contornados ao rodar o setup."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "WinBoot", "operatingSystem": "Windows 11", "applicationCategory": "UtilitiesApplication", "softwareVersion": "1.2.0", "license": "GPL-3.0-or-later", "url": "https://w32x.github.io/winboot.html", "downloadUrl": "https://github.com/w32x/WinBoot/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}, "author": {"@type": "Person", "name": "w32x", "url": "https://github.com/w32x"}, "image": "https://w32x.github.io/assets/winboot-256.png", "description": "Cria unidade de boot WinPE com o instalador e roda o setup de uma ISO para atualizar o Windows 11, chamando diskpart, DISM, 7-Zip e bcdedit direto do binário."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "O que o WinBoot faz?", "acceptedAnswer": {"@type": "Answer", "text": "Prepara uma unidade de boot WinPE com o instalador e roda o setup de uma ISO para atualizar a instalação atual, chamando diskpart, dism, 7z.exe e bcdedit direto do binário."}}, {"@type": "Question", "name": "Quais dependências o WinBoot precisa?", "acceptedAnswer": {"@type": "Answer", "text": "A pasta deps ao lado do executável (ou até seis níveis acima, ou em C:\\Program Files\\7-Zip) com 7z.exe, 7z.dll, dism.7z e hashes.txt. O ZIP da release já traz a pasta deps junto."}}, {"@type": "Question", "name": "Por que o WinBoot pede administrador na abertura?", "acceptedAnswer": {"@type": "Answer", "text": "O manifesto é requireAdministrator: diskpart, DISM e bcdedit não fazem nada sem elevação, então o UAC é pedido já na abertura do app."}}, {"@type": "Question", "name": "O WinBoot contorna os requisitos do Windows 11?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Na atualização a partir de uma ISO, o app grava um unattend.xml próprio (ou copia o informado) com os requisitos do Windows 11 contornados ao rodar o setup."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "w32x", "item": "https://w32x.github.io/"}, {"@type": "ListItem", "position": 2, "name": "WinBoot", "item": "https://w32x.github.io/winboot.html"}]}</script>
 </head>
 <body>
@@ -40,16 +40,16 @@
 </header>
 
 <h1>WinBoot</h1>
-<p class="lead">Unidade de boot, dual-boot e atualização do Windows 11</p>
+<p class="lead">Unidade de boot e atualização do Windows 11</p>
 <div class="app">
   <img src="assets/winboot-256.png" width="120" height="120" alt="Ícone do WinBoot">
   <div class="meta">
-    <p>Cria unidade de boot WinPE com o instalador ou de recuperação em RAMDISK, instala o Windows 11 em outra partição como dual-boot e roda o setup de uma ISO para atualizar a instalação atual, chamando diskpart, DISM, 7-Zip e bcdedit direto do binário.</p>
+    <p>Cria unidade de boot WinPE com o instalador e roda o setup de uma ISO para atualizar o Windows 11, chamando diskpart, DISM, 7-Zip e bcdedit direto do binário.</p>
     <ul class="badges">
       <li>Rust + egui</li>
       <li>Windows 11 x64</li>
       <li>Grátis e código aberto (GPL-3.0-or-later)</li>
-      <li>Versão 1.1.3</li>
+      <li>Versão 1.2.0</li>
     </ul>
     <div class="actions">
       <a class="btn primary" href="https://github.com/w32x/WinBoot/releases/latest">Baixar</a>
@@ -60,8 +60,7 @@
 </div>
 <h2>Recursos</h2>
 <ul class="features">
-  <li>Criar unidade de boot (WinPE) ou de recuperação (RAMDISK) com diskpart e DISM</li>
-  <li>Instalar Windows 11 em outra partição como dual-boot com bcdedit</li>
+  <li>Criar unidade de boot (WinPE) com diskpart, 7-Zip e DISM</li>
   <li>Atualizar o Windows 11 a partir de uma ISO com requisitos contornados</li>
   <li>Dependências portáteis: <code>deps/7z.exe</code>, <code>7z.dll</code>, <code>dism.7z</code> e <code>hashes.txt</code></li>
   <li>Rust + egui com manifesto <code>requireAdministrator</code></li>
@@ -76,7 +75,7 @@ cargo build --release</code></pre>
 <h2>Perguntas frequentes</h2>
 <dl class="faq">
   <dt>O que o WinBoot faz?</dt>
-  <dd>Prepara uma unidade de boot WinPE com o instalador ou de recuperação em RAMDISK, instala o Windows 11 em outra partição como dual-boot e roda o setup de uma ISO para atualizar a instalação atual, chamando diskpart, dism, 7z.exe e bcdedit direto do binário.</dd>
+  <dd>Prepara uma unidade de boot WinPE com o instalador e roda o setup de uma ISO para atualizar a instalação atual, chamando diskpart, dism, 7z.exe e bcdedit direto do binário.</dd>
   <dt>Quais dependências o WinBoot precisa?</dt>
   <dd>A pasta deps ao lado do executável (ou até seis níveis acima, ou em C:\Program Files\7-Zip) com 7z.exe, 7z.dll, dism.7z e hashes.txt. O ZIP da release já traz a pasta deps junto.</dd>
   <dt>Por que o WinBoot pede administrador na abertura?</dt>
@@ -86,7 +85,7 @@ cargo build --release</code></pre>
 </dl>
 <div class="en">
   <h2>English</h2>
-  <p>WinBoot is a native Windows 11 tool in Rust and egui that creates WinPE boot or recovery drives, installs Windows 11 in dual-boot on another partition and runs the ISO setup to upgrade, calling diskpart, DISM, 7-Zip and bcdedit directly.</p>
+  <p>WinBoot is a native Windows 11 tool in Rust and egui that creates a WinPE boot drive with the Windows installer and runs the ISO setup to upgrade, calling diskpart, DISM, 7-Zip and bcdedit directly.</p>
   <p><a href="https://github.com/w32x/WinBoot">Source and releases on GitHub</a>.</p>
 </div>
 <footer>

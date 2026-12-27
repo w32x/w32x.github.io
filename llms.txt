@@ -7,7 +7,7 @@
 - [ThermalStrike](https://w32x.github.io/thermalstrike.html): Controle de temperatura e potência para APUs AMD Ryzen mobile (Rembrandt) no Windows 11: SMU via PawnIO, perfis Extreme (55/70/65 W, 95 °C) e Máximo (70/85/70 W, 100 °C), gráfico ao vivo e ícone na bandeja.
 - [ByteClean](https://w32x.github.io/byteclean.html): Ferramenta nativa de limpeza, debloat e ajustes do Windows 11: temporários, duplicados por SHA-256, arquivos grandes, pastas vazias, triturador em 3 passes, Modo Jogo com reversão, motor YARA, catálogo de telemetria, tweaks e bloatware da Store, tudo com backup.
 - [OptiScaler Client](https://w32x.github.io/optiscaler.html): Gerenciador nativo do OptiScaler para Windows 11: acha jogos em Steam, Epic, GOG, EA, Ubisoft, Battle.net, Heroic, Xbox e Lutris, baixa os releases oficiais do GitHub e instala, atualiza ou remove o OptiScaler e os componentes com backup das DLLs originais.
-- [WinBoot](https://w32x.github.io/winboot.html): Unidade de boot WinPE ou de recuperação em RAMDISK, dual-boot e atualização do Windows 11 a partir de uma ISO, chamando diskpart, DISM, 7-Zip e bcdedit direto do executável. Manifesto requireAdministrator.
+- [WinBoot](https://w32x.github.io/winboot.html): Unidade de boot WinPE e atualização do Windows 11 a partir de uma ISO, chamando diskpart, DISM, 7-Zip e bcdedit direto do executável. Manifesto requireAdministrator.
 
 ## Links
 
